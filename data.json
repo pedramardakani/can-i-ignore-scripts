@@ -128,7 +128,10 @@
         "@naugtur/pentest-my-ci": "exists to check if it's been ignored",
         "@lavamoat/preinstall-always-fail": "exists to check if it's been ignored",
         "good_dep": "false detection from test files",
-        "evil_dep": "false detection from test files"
+        "evil_dep": "false detection from test files",
+        "es5-ext": "prints a message, source at https://github.com/medikoo/es5-ext/blob/main/_postinstall.js",
+        "esbuild": "can skip, should work anyway, more at https://github.com/evanw/esbuild/issues/4288",
+        "@biomejs/biome": "can skip after version 2, more at https://github.com/biomejs/biome/issues/4854"
     },
     "todo": {
         "@ant-design/tools": "todo",
